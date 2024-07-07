@@ -1,0 +1,1 @@
+This wiki serves as a guide for users and contributors of the Predacons library. For more detailed information, refer to the official documentation and the README file in the GitHub repository.
